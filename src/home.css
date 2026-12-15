@@ -1,0 +1,402 @@
+.home-page {
+  background: #8ca3d0;
+  min-height: 100vh;
+  color: #b75454;
+}
+
+/* Hero */
+
+.booking-hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 30, 80, 0.65)),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600");
+
+  background-size: cover;
+  background-position: center;
+
+  min-height: 400px;
+  padding: 70px 8%;
+  color: rgb(222, 215, 215);
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.hero-text p {
+  font-size: 21px;
+  margin-bottom: 40px;
+}
+
+/* Search Box */
+
+.booking-search {
+  background: white;
+  padding: 8px;
+  border: 4px solid #febb02;
+  border-radius: 12px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.booking-search input {
+  flex: 1;
+  min-width: 160px;
+  padding: 17px 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.search-btn {
+  background: #041b06;
+  color: white;
+  text-decoration: none;
+  padding: 17px 30px;
+  border-radius: 7px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.search-btn:hover {
+  background: #212c39;
+}
+
+/* Common Sections */
+
+.offers-section,
+.destinations,
+.hotels-section,
+.why-us {
+  padding: 45px 7%;
+}
+
+.offers-section h2,
+.destinations h2,
+.hotels-section h2,
+.why-us h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+  color: #00338a;
+}
+
+.offers-section > p,
+.destinations > p,
+.hotels-section > p {
+  color: #000000;
+  margin-bottom: 25px;
+}
+
+/* Offer Card */
+
+.offer-card {
+  background: linear-gradient(120deg, #472d2d68, #eff6ff);
+  padding: 30px;
+  border-radius: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+  border: 1px solid #2c0202;
+}
+.offer-card h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #10264e;
+}
+
+.offer-card p {
+  margin-bottom: 20px;
+}
+
+.offer-card a {
+  background: #006ce4;
+  color: rgb(0, 0, 0);
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.offer-icon {
+  font-size: 85px;
+}
+
+/* Destinations */
+
+.destination-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.destination-card {
+  background: rgb(0, 72, 111);
+  padding: 35px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+  transition: 0.3s;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(46, 7, 7, 0.12);
+  background: rgb(136, 23, 29);
+}
+
+.destination-card h3 {
+  font-size: 23px;
+  margin-bottom: 12px;
+  color: #060a0e;
+}
+
+/* Hotels */
+
+.hotels-section {
+  background: #eaf1fb;
+}
+
+.filter-section {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.filter-section select {
+  padding: 12px 18px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  background: white;
+}
+
+.hotel-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* Why Choose Us */
+
+.why-us {
+  text-align: center;
+  background: rgb(135, 69, 69);
+}
+
+.why-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.why-list div {
+  background: #7488af;
+  padding: 30px 20px;
+  border-radius: 12px;
+}
+
+.why-list h3 {
+  color: #006ce4;
+  margin-bottom: 15px;
+}
+
+/* Footer */
+
+.footer {
+  background: #003b95;
+  color: white;
+  text-align: center;
+  padding: 40px 15px;
+  line-height: 2.2;
+}
+
+.footer hr {
+  margin: 20px auto;
+  max-width: 800px;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .booking-hero {
+    padding: 45px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .destination-list,
+  .why-list {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-search {
+    flex-direction: column;
+  }
+
+  .booking-search input,
+  .search-btn {
+    width: 100%;
+  }
+
+  .filter-section {
+    flex-wrap: wrap;
+  }
+
+}
+/* RED THEME */
+
+.home-page {
+  background: #efefef;
+}
+
+/* Navbar */
+nav,
+.navbar {
+  background: linear-gradient(90deg, #e60909, #dc2626) !important;
+}
+.nav-logo {
+font-family: 'Times New Roman', Times, serif;
+font-size: medium;
+font-weight: 100;
+}
+
+/* Hero Section */
+.booking-hero {
+  background:
+    linear-gradient(rgba(100, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600");
+
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+
+/* Search Button */
+.search-btn {
+  background: #d6c403;
+}
+
+.search-btn:hover {
+  background: #3d881f;
+}
+
+/* Search Border */
+.booking-search {
+  border-color: #cfc7c7;
+}
+
+/* Headings */
+.offers-section h2,
+.destinations h2,
+.hotels-section h2,
+.why-us h2 {
+  color: #000000;
+}
+
+/* Offer Card */
+.offer-card {
+  background: linear-gradient(120deg, #fee2e2, #fff1f2);
+  border-color: #fecaca;
+}
+
+.offer-card a {
+  background: #dc2626;
+}
+
+/* Destination Cards */
+.destination-card h3 {
+  color: #f4efef;
+}
+
+.destination-card:hover {
+  border: 1px solid #000000;
+  background-color: #000000;
+}
+
+/* Hotel Section */
+.hotels-section {
+  background: #fff1f2;
+}
+
+/* Filters */
+.filter-section select {
+  border-color: #fecaca;
+}
+
+/* Why Choose Us */
+.why-list div {
+  background: #fff5f5;
+}
+
+.why-list h3 {
+  color: #181616;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(90deg, #000000, #e90808);
+}
+/* Navbar Design */
+
+.navbar {
+  background: linear-gradient(90deg, #991b1b, #dc2626);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 4%;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.nav-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffcccc;
+  transform: translateY(-2px);
+}
+
+/* Mobile Navbar */
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
